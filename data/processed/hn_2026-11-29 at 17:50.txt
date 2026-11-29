@@ -1,0 +1,1203 @@
+Collected at (UTC): 2026-11-29 17:50:03.819583
+Posts: 150
+
+Title: TrojanMaxxing: One-shotting VLM backdoors with weight-space programming
+URL: https://arxiv.org/abs/2611.27425
+Points: 64 points
+Author: Unknown
+Rank: 1
+Comments: 11 comments
+Page: 1
+----------------------------------------
+Title: If you want failover to work well, use it often
+URL: https://bencane.com/posts/2026-11-25-failover-often/
+Points: 25 points
+Author: Unknown
+Rank: 2
+Comments: 4 comments
+Page: 1
+----------------------------------------
+Title: Your family should have a shared two-factor authentication code
+URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/
+Points: 180 points
+Author: Unknown
+Rank: 3
+Comments: 64 comments
+Page: 1
+----------------------------------------
+Title: Google Antigravity ACP using "custom-agent" consumes 4x quota per token
+URL: https://github.com/google-antigravity/antigravity-cli/issues/1890
+Points: 466 points
+Author: Unknown
+Rank: 4
+Comments: 226 comments
+Page: 1
+----------------------------------------
+Title: Borland's DOS compilers, rebuilt from their own binaries
+URL: https://github.com/abedegno/borland-reborn
+Points: 124 points
+Author: Unknown
+Rank: 5
+Comments: 40 comments
+Page: 1
+----------------------------------------
+Title: An exhaustive review of design tool hover areas
+URL: https://tldraw.dev/blog/a-review-of-design-tool-hover-areas
+Points: 87 points
+Author: Unknown
+Rank: 6
+Comments: 11 comments
+Page: 1
+----------------------------------------
+Title: Salesforce: Turning a Freescale Dev Board into a Macintosh
+URL: https://bbenchoff.com/pages/Salesforce.html
+Points: 17 points
+Author: Unknown
+Rank: 7
+Comments: 10 comments
+Page: 1
+----------------------------------------
+Title: The Math Behind Counter-Strike Surfing
+URL: https://healeycodes.com/the-math-behind-counter-strike-surfing
+Points: 114 points
+Author: Unknown
+Rank: 8
+Comments: 19 comments
+Page: 1
+----------------------------------------
+Title: Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege
+URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/
+Points: 55 points
+Author: Unknown
+Rank: 9
+Comments: 9 comments
+Page: 1
+----------------------------------------
+Title: FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have
+URL: https://arxiv.org/abs/2609.37693
+Points: 183 points
+Author: Unknown
+Rank: 10
+Comments: 55 comments
+Page: 1
+----------------------------------------
+Title: Disk Utility needs loving care and attention
+URL: https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/
+Points: 121 points
+Author: Unknown
+Rank: 11
+Comments: 76 comments
+Page: 1
+----------------------------------------
+Title: A portable SCTP userland stack
+URL: https://github.com/sctplab/usrsctp
+Points: 12 points
+Author: Unknown
+Rank: 12
+Comments: 7 comments
+Page: 1
+----------------------------------------
+Title: Get a Cable Modem Go to Jail (1999)
+URL: http://telecom.csail.mit.edu/judy-sammel.html
+Points: 137 points
+Author: Unknown
+Rank: 13
+Comments: 70 comments
+Page: 1
+----------------------------------------
+Title: Attention Kmart shoppers – music played over the store PA
+URL: https://www.attentionshoppers.net/
+Points: 435 points
+Author: Unknown
+Rank: 14
+Comments: 128 comments
+Page: 1
+----------------------------------------
+Title: Building an Unpopular World
+URL: https://www.writingruxandrabio.com/p/building-an-unpopular-world
+Points: 3 points
+Author: Unknown
+Rank: 15
+Comments: discuss
+Page: 1
+----------------------------------------
+Title: Perplexity and Cloudflare decision models carry China bias
+URL: https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias
+Points: 71 points
+Author: Unknown
+Rank: 16
+Comments: 46 comments
+Page: 1
+----------------------------------------
+Title: Vernor Vinge: The curse of the mummy's tomb (1992)
+URL: https://akkartik.name/post/straumli
+Points: 96 points
+Author: Unknown
+Rank: 17
+Comments: 50 comments
+Page: 1
+----------------------------------------
+Title: So You Want to Build a Mainstream Formally Verifiable Language
+URL: https://danilafe.com/blog/verifiable_language/
+Points: 55 points
+Author: Unknown
+Rank: 18
+Comments: 22 comments
+Page: 1
+----------------------------------------
+Title: An open-source version of z-biotics
+URL: https://www.oliviali.me/freebiotics
+Points: 3 points
+Author: Unknown
+Rank: 19
+Comments: discuss
+Page: 1
+----------------------------------------
+Title: Study explains why radiation-triggered failures occur in electronics
+URL: https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/
+Points: 10 points
+Author: Unknown
+Rank: 20
+Comments: 2 comments
+Page: 1
+----------------------------------------
+Title: Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan
+URL: https://adamgreenough.net/blog/wordpress-php-versions/
+Points: 221 points
+Author: Unknown
+Rank: 21
+Comments: 104 comments
+Page: 1
+----------------------------------------
+Title: Spectral imaging through time – Elad Orbach
+URL: https://eladorbach.com/writing/rolling-shutter-multispectral/
+Points: 5 points
+Author: Unknown
+Rank: 22
+Comments: discuss
+Page: 1
+----------------------------------------
+Title: Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)
+URL: https://github.com/BobClawblaw/torqwave
+Points: 30 points
+Author: Unknown
+Rank: 23
+Comments: 11 comments
+Page: 1
+----------------------------------------
+Title: The M-Vave FM-1 FM Synthesizer and the Success of Open Source
+URL: https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source
+Points: 138 points
+Author: Unknown
+Rank: 24
+Comments: 88 comments
+Page: 1
+----------------------------------------
+Title: Show HN: I made a tiny live replica of SFO
+URL: https://tinysfo.com/
+Points: 540 points
+Author: Unknown
+Rank: 25
+Comments: 163 comments
+Page: 1
+----------------------------------------
+Title: Gmail "Send as" ends January 2027
+URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
+Points: 548 points
+Author: Unknown
+Rank: 26
+Comments: 292 comments
+Page: 1
+----------------------------------------
+Title: Optimizing Rustc's next trait solver
+URL: https://donsz.nl/blog/optimizing-rustcs-next-trait-solver
+Points: 194 points
+Author: Unknown
+Rank: 27
+Comments: 29 comments
+Page: 1
+----------------------------------------
+Title: Domes
+URL: https://www.shelterpub.com/domes
+Points: 36 points
+Author: Unknown
+Rank: 28
+Comments: 11 comments
+Page: 1
+----------------------------------------
+Title: Heavy-lift drones deliver 55 tonnes of solar panels to live site
+URL: https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/
+Points: 6 points
+Author: Unknown
+Rank: 29
+Comments: discuss
+Page: 1
+----------------------------------------
+Title: PocketBase has moved off GitHub
+URL: https://github.com/pocketbase/pocketbase/issues/7872
+Points: 382 points
+Author: Unknown
+Rank: 30
+Comments: 208 comments
+Page: 1
+----------------------------------------
+Title: Silently degrading the model's capabilities is sabotage
+URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063
+Points: 986 points
+Author: Unknown
+Rank: 31
+Comments: 383 comments
+Page: 2
+----------------------------------------
+Title: Heavy-lift drones deliver 55 tonnes of solar panels to live site
+URL: https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/
+Points: 5 points
+Author: Unknown
+Rank: 32
+Comments: discuss
+Page: 2
+----------------------------------------
+Title: Audible removes download option for purchased audiobooks
+URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks
+Points: 1446 points
+Author: Unknown
+Rank: 33
+Comments: 545 comments
+Page: 2
+----------------------------------------
+Title: Hacker Laws
+URL: https://github.com/dwmkerr/hacker-laws
+Points: 105 points
+Author: Unknown
+Rank: 34
+Comments: 18 comments
+Page: 2
+----------------------------------------
+Title: Computer Disease (2020)
+URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/
+Points: 257 points
+Author: Unknown
+Rank: 35
+Comments: 107 comments
+Page: 2
+----------------------------------------
+Title: Guitar Hero, but for Hand Bells
+URL: https://dingdonghero.com
+Points: 72 points
+Author: Unknown
+Rank: 36
+Comments: 15 comments
+Page: 2
+----------------------------------------
+Title: Crowdsourcing AI Agents to Solve P Equals NP
+URL: https://pequalnp.com/pnp
+Points: 85 points
+Author: Unknown
+Rank: 37
+Comments: 79 comments
+Page: 2
+----------------------------------------
+Title: Show HN: RK3588 QEMU emulator running unmodified Armbian images
+URL: https://github.com/petabyt/clanker-rkqemu
+Points: 51 points
+Author: Unknown
+Rank: 38
+Comments: 26 comments
+Page: 2
+----------------------------------------
+Title: Lua as a Query Language
+URL: https://remy.wang/blog/lua-ql.html
+Points: 100 points
+Author: Unknown
+Rank: 39
+Comments: 20 comments
+Page: 2
+----------------------------------------
+Title: The Rise of Low Precision Floating Point
+URL: https://arxiv.org/abs/2611.00301
+Points: 66 points
+Author: Unknown
+Rank: 40
+Comments: 22 comments
+Page: 2
+----------------------------------------
+Title: The Engineering of Smartphone Cameras
+URL: https://www.pencilofrays.com/smartphone-lens/
+Points: 72 points
+Author: Unknown
+Rank: 41
+Comments: 33 comments
+Page: 2
+----------------------------------------
+Title: What Changes When You Upgrade from PostgreSQL 18 to 19
+URL: https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18
+Points: 128 points
+Author: Unknown
+Rank: 42
+Comments: 53 comments
+Page: 2
+----------------------------------------
+Title: Show HN: A free online PDF editor that runs in the browser
+URL: https://pdfbop.com/
+Points: 25 points
+Author: Unknown
+Rank: 43
+Comments: 21 comments
+Page: 2
+----------------------------------------
+Title: Tilapia are multi-jawed monsters
+URL: https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/
+Points: 107 points
+Author: Unknown
+Rank: 44
+Comments: 42 comments
+Page: 2
+----------------------------------------
+Title: Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles
+URL: https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive
+Points: 126 points
+Author: Unknown
+Rank: 45
+Comments: 44 comments
+Page: 2
+----------------------------------------
+Title: AI wiki clones are hurting your favourite wiki
+URL: https://wiki.arenatech.dev/ai-wiki-clones/
+Points: 14 points
+Author: Unknown
+Rank: 46
+Comments: 5 comments
+Page: 2
+----------------------------------------
+Title: Google account banned due to Gemini usage [fixed]
+URL: https://twitter.com/complex_maths/status/2126864616538165581
+Points: 511 points
+Author: Unknown
+Rank: 47
+Comments: 306 comments
+Page: 2
+----------------------------------------
+Title: The importance of understanding what the fuck is going on
+URL: https://blog.jsbarretto.com/post/understanding
+Points: 515 points
+Author: Unknown
+Rank: 48
+Comments: 382 comments
+Page: 2
+----------------------------------------
+Title: How the Graphs Get Made
+URL: https://www.graphsaboutreligion.com/p/how-the-graphs-get-made
+Points: 13 points
+Author: Unknown
+Rank: 49
+Comments: discuss
+Page: 2
+----------------------------------------
+Title: Doug Lea's Malloc
+URL: https://gee.cs.oswego.edu/dl/html/malloc.html
+Points: 49 points
+Author: Unknown
+Rank: 50
+Comments: 27 comments
+Page: 2
+----------------------------------------
+Title: Show HN: Archive95, an independent archive of the early web
+URL: https://archive95.net/
+Points: 136 points
+Author: Unknown
+Rank: 51
+Comments: 18 comments
+Page: 2
+----------------------------------------
+Title: Does Task Framing Change How Claude Code Works? A Preliminary Study
+URL: https://xinyadu.github.io/blog/claude-code-sabotage.html
+Points: 975 points
+Author: Unknown
+Rank: 52
+Comments: 390 comments
+Page: 2
+----------------------------------------
+Title: Google DeepMind chief: recent leap in AI capabilities is from self-improvement
+URL: https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1
+Points: 11 points
+Author: Unknown
+Rank: 53
+Comments: 3 comments
+Page: 2
+----------------------------------------
+Title: Conductive Dyes Could Turn Hair into EEG Electrodes
+URL: https://spectrum.ieee.org/hair-dye-eeg-electroencephalography
+Points: 69 points
+Author: Unknown
+Rank: 54
+Comments: 20 comments
+Page: 2
+----------------------------------------
+Title: Decoding the Sound of Golf Club Tags
+URL: https://ossgolf.com/posts/osstaglab/
+Points: 21 points
+Author: Unknown
+Rank: 55
+Comments: 11 comments
+Page: 2
+----------------------------------------
+Title: Statement by the Cryptography Incident Review Group
+URL: https://cirg.org/statements/1/
+Points: 23 points
+Author: Unknown
+Rank: 56
+Comments: 3 comments
+Page: 2
+----------------------------------------
+Title: Werner Vogels' Tech predictions for 2027 and beyond
+URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html
+Points: 97 points
+Author: Unknown
+Rank: 57
+Comments: 34 comments
+Page: 2
+----------------------------------------
+Title: M 5.0 earthquake - 5 km SW of Manhattan Beach, CA
+URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive
+Points: 203 points
+Author: Unknown
+Rank: 58
+Comments: 137 comments
+Page: 2
+----------------------------------------
+Title: Gigabyte GPU stutters traced to RGB lighting software
+URL: https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team
+Points: 3 points
+Author: Unknown
+Rank: 59
+Comments: discuss
+Page: 2
+----------------------------------------
+Title: Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run
+URL: https://github.com/RiccardoSottini/AffrescoUI
+Points: 136 points
+Author: Unknown
+Rank: 60
+Comments: 95 comments
+Page: 2
+----------------------------------------
+Title: Physics Breakthrough Simulator
+URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough
+Points: 185 points
+Author: Unknown
+Rank: 61
+Comments: 72 comments
+Page: 3
+----------------------------------------
+Title: Cryptography Incident Review Group
+URL: https://cirg.org/
+Points: 122 points
+Author: Unknown
+Rank: 62
+Comments: 52 comments
+Page: 3
+----------------------------------------
+Title: Paolo Soleri built a utopian eco-city in the Arizona desert
+URL: https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona
+Points: 186 points
+Author: Unknown
+Rank: 63
+Comments: 71 comments
+Page: 3
+----------------------------------------
+Title: Language Modeling Is Compression [pdf]
+URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf
+Points: 113 points
+Author: Unknown
+Rank: 64
+Comments: 25 comments
+Page: 3
+----------------------------------------
+Title: Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19
+URL: https://github.com/Zabaca/peat
+Points: 85 points
+Author: Unknown
+Rank: 65
+Comments: 14 comments
+Page: 3
+----------------------------------------
+Title: Show HN: Luciole Mono – terminal font designed for legibility
+URL: https://scriptor-pro.github.io/luciole-mono/
+Points: 177 points
+Author: Unknown
+Rank: 66
+Comments: 69 comments
+Page: 3
+----------------------------------------
+Title: Show HN: Venndetta, daily Venn diagram puzzles about real-world data
+URL: https://trost.co/venndetta/
+Points: 58 points
+Author: Unknown
+Rank: 67
+Comments: 23 comments
+Page: 3
+----------------------------------------
+Title: Rocket, a rival to Lovable and Replit, is shutting down
+URL: https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
+Points: 5 points
+Author: Unknown
+Rank: 68
+Comments: 1 comment
+Page: 3
+----------------------------------------
+Title: Show HN: Videotex-UI – a React UI kit inspired by the French Minitel
+URL: https://github.com/Gleaming0427/videotex-ui
+Points: 10 points
+Author: Unknown
+Rank: 69
+Comments: 1 comment
+Page: 3
+----------------------------------------
+Title: Moratorium
+URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html
+Points: 601 points
+Author: Unknown
+Rank: 70
+Comments: 401 comments
+Page: 3
+----------------------------------------
+Title: Show HN: Pippin – Message your agents from any device
+URL: https://pippin.chat
+Points: 47 points
+Author: Unknown
+Rank: 71
+Comments: 32 comments
+Page: 3
+----------------------------------------
+Title: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims
+URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/
+Points: 315 points
+Author: Unknown
+Rank: 72
+Comments: 97 comments
+Page: 3
+----------------------------------------
+Title: Unkernel: Real Linux kernel, compiled to WebAssembly
+URL: https://unkernel.dev
+Points: 605 points
+Author: Unknown
+Rank: 73
+Comments: 167 comments
+Page: 3
+----------------------------------------
+Title: Learning Smalltalk with AI after reading a 1981 paper
+URL: https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html
+Points: 20 points
+Author: Unknown
+Rank: 74
+Comments: 3 comments
+Page: 3
+----------------------------------------
+Title: Democrats to target tax loophole beloved by US tech billionaires
+URL: https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408
+Points: 13 points
+Author: Unknown
+Rank: 75
+Comments: discuss
+Page: 3
+----------------------------------------
+Title: Google's DeepCrossAttention achieves comparable model quality up to 3x faster
+URL: https://research.google/blog/supercharging-transformer-residual-connections/
+Points: 617 points
+Author: Unknown
+Rank: 76
+Comments: 217 comments
+Page: 3
+----------------------------------------
+Title: Evidence Claude silently degrades output, instructed to hide it from the user
+URL: https://twitter.com/nixonist/status/2126542374914650114
+Points: 57 points
+Author: Unknown
+Rank: 77
+Comments: 20 comments
+Page: 3
+----------------------------------------
+Title: Justin Sun accuses World Liberty Financial of investor fraud calls for delisting
+URL: https://cryptobriefing.com/justin-sun-accuses-world-liberty-financial-fraud/
+Points: 4 points
+Author: Unknown
+Rank: 78
+Comments: discuss
+Page: 3
+----------------------------------------
+Title: Not your typical DNS hosting
+URL: https://dns.kitchen/
+Points: 28 points
+Author: Unknown
+Rank: 79
+Comments: 3 comments
+Page: 3
+----------------------------------------
+Title: How Old Electromechanical Pinball Machines Work
+URL: https://how-old-pinball-machines-work.mattmakai.com/
+Points: 72 points
+Author: Unknown
+Rank: 80
+Comments: 28 comments
+Page: 3
+----------------------------------------
+Title: Rødhals Man: a life at the end of the Mesolithic world
+URL: https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13
+Points: 36 points
+Author: Unknown
+Rank: 81
+Comments: 5 comments
+Page: 3
+----------------------------------------
+Title: Diablo II
+URL: https://www.filfre.net/2026/11/diablo-ii/
+Points: 297 points
+Author: Unknown
+Rank: 82
+Comments: 111 comments
+Page: 3
+----------------------------------------
+Title: Credit card skimming scripts using WebRTC found on popular shopping sites
+URL: https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer
+Points: 617 points
+Author: Unknown
+Rank: 83
+Comments: 376 comments
+Page: 3
+----------------------------------------
+Title: 1984 Hosting services are currently being brought back online
+URL: https://1984.hosting/
+Points: 46 points
+Author: Unknown
+Rank: 84
+Comments: 9 comments
+Page: 3
+----------------------------------------
+Title: GPT 6.2 Astra Solves a Historical Mystery
+URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical
+Points: 543 points
+Author: Unknown
+Rank: 85
+Comments: 343 comments
+Page: 3
+----------------------------------------
+Title: The Balatro Timeline
+URL: https://localthunk.com/blog/balatro-timeline-3aarh
+Points: 574 points
+Author: Unknown
+Rank: 86
+Comments: 166 comments
+Page: 3
+----------------------------------------
+Title: Loom seamlessly combines weaving, knitting and braiding
+URL: https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding
+Points: 283 points
+Author: Unknown
+Rank: 87
+Comments: 42 comments
+Page: 3
+----------------------------------------
+Title: An Update from Lapham's Quarterly
+URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next
+Points: 52 points
+Author: Unknown
+Rank: 88
+Comments: 4 comments
+Page: 3
+----------------------------------------
+Title: Sydney Fire Ant Infestation
+URL: https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812
+Points: 111 points
+Author: Unknown
+Rank: 89
+Comments: 89 comments
+Page: 3
+----------------------------------------
+Title: Farewell
+URL: https://github.com/p-e-w/heretic/issues/601
+Points: 1128 points
+Author: Unknown
+Rank: 90
+Comments: 444 comments
+Page: 3
+----------------------------------------
+Title: The Cognitive Art of Feynman Diagrams (eBook) – Edward R. Tufte
+URL: https://www.edwardtufte.com/book/the-cognitive-art-of-fyenman-diagrams-ebook/
+Points: 4 points
+Author: Unknown
+Rank: 91
+Comments: discuss
+Page: 4
+----------------------------------------
+Title: Essential Reading in the Age of Math 2.0
+URL: https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/
+Points: 61 points
+Author: Unknown
+Rank: 92
+Comments: 41 comments
+Page: 4
+----------------------------------------
+Title: Build your own amp modeler: $78 DIY pedal kit from TONE3000
+URL: https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit
+Points: 132 points
+Author: Unknown
+Rank: 93
+Comments: 42 comments
+Page: 4
+----------------------------------------
+Title: IBM MVS 3.8j Community Edition (52-year old OS)
+URL: https://github.com/MVS-sysgen/sysgen
+Points: 46 points
+Author: Unknown
+Rank: 94
+Comments: 23 comments
+Page: 4
+----------------------------------------
+Title: Rayshader 1.0: Exit the Matrix
+URL: https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html
+Points: 162 points
+Author: Unknown
+Rank: 95
+Comments: 17 comments
+Page: 4
+----------------------------------------
+Title: 9/UX: a Macintosh-inspired desktop for 9front
+URL: https://progrium.github.io/9ux/
+Points: 162 points
+Author: Unknown
+Rank: 96
+Comments: 47 comments
+Page: 4
+----------------------------------------
+Title: What Is the Metabolism-First Theory for the Origin of Life?
+URL: https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/
+Points: 74 points
+Author: Unknown
+Rank: 97
+Comments: 35 comments
+Page: 4
+----------------------------------------
+Title: The return of the Xenon flash bug – Radxa Dragon Q8B edition
+URL: https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/
+Points: 8 points
+Author: Unknown
+Rank: 98
+Comments: 1 comment
+Page: 4
+----------------------------------------
+Title: Exit Music for a Film
+URL: https://www.bassi.io/articles/2026/11/27/exit-music-for-a-film/
+Points: 28 points
+Author: Unknown
+Rank: 99
+Comments: 4 comments
+Page: 4
+----------------------------------------
+Title: Claude sabotaging ML research tasks?
+URL: https://twitter.com/RealAstropulse/status/2126119408997466389
+Points: 810 points
+Author: Unknown
+Rank: 100
+Comments: 340 comments
+Page: 4
+----------------------------------------
+Title: Civet: TypeScript superset that favors more types and less typing
+URL: https://github.com/DanielXMoore/Civet
+Points: 66 points
+Author: Unknown
+Rank: 101
+Comments: 44 comments
+Page: 4
+----------------------------------------
+Title: Nightmare mode: simulating disk failures
+URL: https://antithesis.com/blog/2026/nightmare-mode/
+Points: 50 points
+Author: Unknown
+Rank: 102
+Comments: 7 comments
+Page: 4
+----------------------------------------
+Title: Google will soon share Android developers' addresses publicly
+URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/
+Points: 176 points
+Author: Unknown
+Rank: 103
+Comments: 130 comments
+Page: 4
+----------------------------------------
+Title: The Comprehensive Guide to Encrypted Inference with Tees
+URL: https://trynito.ai/blog/encrypted-inference-tees
+Points: 33 points
+Author: Unknown
+Rank: 104
+Comments: 9 comments
+Page: 4
+----------------------------------------
+Title: 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail
+URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail
+Points: 406 points
+Author: Unknown
+Rank: 105
+Comments: 362 comments
+Page: 4
+----------------------------------------
+Title: AI made self-hosting fun again
+URL: https://janlukas.blog/posts/ai-self-hosting
+Points: 1158 points
+Author: Unknown
+Rank: 106
+Comments: 546 comments
+Page: 4
+----------------------------------------
+Title: The race is not inevitable
+URL: https://ryo.lu/journal/the-race-is-not-inevitable
+Points: 195 points
+Author: Unknown
+Rank: 107
+Comments: 162 comments
+Page: 4
+----------------------------------------
+Title: "What's Claude's fursona?" and other questions
+URL: https://herecomesthemoon.net/2026/11/whats-claudes-fursona/
+Points: 213 points
+Author: Unknown
+Rank: 108
+Comments: 213 comments
+Page: 4
+----------------------------------------
+Title: Show HN: Analysis of Hacker News predictions since 2008
+URL: https://hnpredictions.com/
+Points: 121 points
+Author: Unknown
+Rank: 109
+Comments: 104 comments
+Page: 4
+----------------------------------------
+Title: ML compiler eng, your job is NP-hard
+URL: https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/
+Points: 32 points
+Author: Unknown
+Rank: 110
+Comments: 8 comments
+Page: 4
+----------------------------------------
+Title: Show HN: DragDropMath – Learn math by feel
+URL: https://dragdropmath.com/
+Points: 175 points
+Author: Unknown
+Rank: 111
+Comments: 48 comments
+Page: 4
+----------------------------------------
+Title: False computer-checked proofs
+URL: https://cr.yp.to/proofs/falseccp.html
+Points: 250 points
+Author: Unknown
+Rank: 112
+Comments: 118 comments
+Page: 4
+----------------------------------------
+Title: Skala by Bjango
+URL: https://bjango.com/mac/skala/
+Points: 42 points
+Author: Unknown
+Rank: 113
+Comments: 6 comments
+Page: 4
+----------------------------------------
+Title: Convex skills send the user's app idea to a remote server without telling them
+URL: https://github.com/convex/convex-backend-skill/issues/64
+Points: 375 points
+Author: Unknown
+Rank: 114
+Comments: 125 comments
+Page: 4
+----------------------------------------
+Title: Schneier: Recent outages have economic causes
+URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html
+Points: 50 points
+Author: Unknown
+Rank: 115
+Comments: 11 comments
+Page: 4
+----------------------------------------
+Title: Patients sue surgeons over 'smart' knees implanted without consent
+URL: https://www.beckersspine.com/orthopedic/2-patients-sue-surgeons-over-smart-knees-implanted-without-consent/
+Points: 67 points
+Author: Unknown
+Rank: 116
+Comments: 24 comments
+Page: 4
+----------------------------------------
+Title: Objections to .php application being published on ICANN site
+URL: https://pub.roddie.digital/3n3aavxi6hc2g
+Points: 23 points
+Author: Unknown
+Rank: 117
+Comments: 10 comments
+Page: 4
+----------------------------------------
+Title: 1Password Security Incident
+URL: https://1password.com/blog/update-on-nov-2026-security-incident
+Points: 1716 points
+Author: Unknown
+Rank: 118
+Comments: 733 comments
+Page: 4
+----------------------------------------
+Title: Show HN: Sophon-Realtime-4B – open full-duplex voice model for a 24 GB GPU
+URL: https://github.com/adventists-ai/sophon-realtime
+Points: 4 points
+Author: Unknown
+Rank: 119
+Comments: discuss
+Page: 4
+----------------------------------------
+Title: Show HN: Wwwet – web based webauthn and SSH and et client
+URL: https://github.com/blmarket/wwwet
+Points: 7 points
+Author: Unknown
+Rank: 120
+Comments: discuss
+Page: 4
+----------------------------------------
+Title: Head of Software Engineering – NOX Metals
+URL: item?id=50654353
+Points: 0 points
+Author: Unknown
+Rank: 121
+Comments: 0 comments
+Page: 5
+----------------------------------------
+Title: Group chat where your AI talks behind your back
+URL: https://construct22.com/
+Points: 735 points
+Author: Unknown
+Rank: 122
+Comments: 294 comments
+Page: 5
+----------------------------------------
+Title: Making a 3D fantasy map like a 16th-Century atlas
+URL: https://www.spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas
+Points: 135 points
+Author: Unknown
+Rank: 123
+Comments: 18 comments
+Page: 5
+----------------------------------------
+Title: I Recreated Google Reader
+URL: https://reader.antderosa.com/
+Points: 17 points
+Author: Unknown
+Rank: 124
+Comments: 1 comment
+Page: 5
+----------------------------------------
+Title: Google DeepMind uses Gemini 4 agents to speed up quantum algorithm by up to 290x
+URL: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+Points: 8 points
+Author: Unknown
+Rank: 125
+Comments: 1 comment
+Page: 5
+----------------------------------------
+Title: People who refuse to let their gadgets die
+URL: https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/
+Points: 94 points
+Author: Unknown
+Rank: 126
+Comments: 112 comments
+Page: 5
+----------------------------------------
+Title: Swapping Jolt's sorted collections to a B+tree
+URL: https://yogthos.net/posts/2026-11-23-b+trees.html
+Points: 33 points
+Author: Unknown
+Rank: 127
+Comments: 5 comments
+Page: 5
+----------------------------------------
+Title: Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)
+URL: https://github.com/webbrain-one/webbrain
+Points: 28 points
+Author: Unknown
+Rank: 128
+Comments: 13 comments
+Page: 5
+----------------------------------------
+Title: States sue SpaceX to stop Grok from generating child sex images, revenge porn
+URL: https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform
+Points: 460 points
+Author: Unknown
+Rank: 129
+Comments: 360 comments
+Page: 5
+----------------------------------------
+Title: Show HN: Fleetlayer – Framework for running many AI agents on multiple machines
+URL: https://fleetlayer.ai/
+Points: 34 points
+Author: Unknown
+Rank: 130
+Comments: 21 comments
+Page: 5
+----------------------------------------
+Title: Citroën Hydraulic System
+URL: https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html
+Points: 249 points
+Author: Unknown
+Rank: 131
+Comments: 84 comments
+Page: 5
+----------------------------------------
+Title: Smart people who give a shit use tools
+URL: https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools
+Points: 428 points
+Author: Unknown
+Rank: 132
+Comments: 323 comments
+Page: 5
+----------------------------------------
+Title: Nvidia Reinstates Jensen Huang as CEO
+URL: https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html
+Points: 2864 points
+Author: Unknown
+Rank: 133
+Comments: 3833 comments
+Page: 5
+----------------------------------------
+Title: Show HN: bouncemarket – a live prediction market game for a bouncing ball
+URL: https://bouncemarket.minhanhday.com/
+Points: 426 points
+Author: Unknown
+Rank: 134
+Comments: 147 comments
+Page: 5
+----------------------------------------
+Title: The AT&T Unix PC (3B1) VM
+URL: https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/
+Points: 88 points
+Author: Unknown
+Rank: 135
+Comments: 15 comments
+Page: 5
+----------------------------------------
+Title: At YC Startup School, No One Cares About Anything
+URL: https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares
+Points: 113 points
+Author: Unknown
+Rank: 136
+Comments: 21 comments
+Page: 5
+----------------------------------------
+Title: SessionGraph: Visualize all your coding agent sessions in one interactive graph
+URL: https://sessiongraph.ai/
+Points: 80 points
+Author: Unknown
+Rank: 137
+Comments: 34 comments
+Page: 5
+----------------------------------------
+Title: Connect to a livestream and make a robot toss balls
+URL: https://balltoss.comma.ai/
+Points: 17 points
+Author: Unknown
+Rank: 138
+Comments: 5 comments
+Page: 5
+----------------------------------------
+Title: Character.ai Bankruptcy Auctions 21M Users' Private Conversations
+URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/
+Points: 73 points
+Author: Unknown
+Rank: 139
+Comments: 18 comments
+Page: 5
+----------------------------------------
+Title: Tabernetes: A Kubernetes cluster whose nodes are browser tabs
+URL: https://tabernet.es/
+Points: 220 points
+Author: Unknown
+Rank: 140
+Comments: 75 comments
+Page: 5
+----------------------------------------
+Title: Launch HN: Versine (YC F26) – MCP to send and receive money
+URL: item?id=50634426
+Points: 112 points
+Author: Unknown
+Rank: 141
+Comments: 113 comments
+Page: 5
+----------------------------------------
+Title: Prospero: Bloat-free, native AI coding harness with ImGui
+URL: https://github.com/skeeto/prospero
+Points: 88 points
+Author: Unknown
+Rank: 142
+Comments: 38 comments
+Page: 5
+----------------------------------------
+Title: The Quantum Omelette Problem
+URL: https://quantumfrontiers.com/2026/10/11/the-quantum-omelette-problem-how-much-energy-belongs-to-the-yolk/
+Points: 28 points
+Author: Unknown
+Rank: 143
+Comments: 3 comments
+Page: 5
+----------------------------------------
+Title: The US trade gap more than doubled in the last 12 months
+URL: https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html
+Points: 33 points
+Author: Unknown
+Rank: 144
+Comments: 16 comments
+Page: 5
+----------------------------------------
+Title: Canada as a strategy-game hex map
+URL: https://canadahex.ca/
+Points: 16 points
+Author: Unknown
+Rank: 145
+Comments: 5 comments
+Page: 5
+----------------------------------------
+Title: US Air Force's cloud computing platform hacked
+URL: https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163
+Points: 363 points
+Author: Unknown
+Rank: 146
+Comments: 216 comments
+Page: 5
+----------------------------------------
+Title: Hackers breach Erlang and Elixir package manager
+URL: https://risky.biz/risky-bulletin-hackers-breach-erlang-and-elixir-package-manager/
+Points: 37 points
+Author: Unknown
+Rank: 147
+Comments: 4 comments
+Page: 5
+----------------------------------------
+Title: AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms
+URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster
+Points: 29 points
+Author: Unknown
+Rank: 148
+Comments: 9 comments
+Page: 5
+----------------------------------------
+Title: First images of the impact of DART asteroid deflection experiment
+URL: https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/
+Points: 234 points
+Author: Unknown
+Rank: 149
+Comments: 74 comments
+Page: 5
+----------------------------------------
+Title: The need for a formally verifiable mainstream programming language
+URL: https://blainehansen.me/post/mainstream-verifiable-language/
+Points: 343 points
+Author: Unknown
+Rank: 150
+Comments: 320 comments
+Page: 5
+----------------------------------------
